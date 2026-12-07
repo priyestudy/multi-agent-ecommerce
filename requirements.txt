@@ -1,0 +1,7 @@
+# Core project uses only the Python standard library.
+
+# Optional: enables LLM intent classification and reply rephrasing (OPENAI_API_KEY).
+openai>=1.0
+
+# Optional: stores conversation history in PostgreSQL (DATABASE_URL).
+psycopg[binary]>=3.1
